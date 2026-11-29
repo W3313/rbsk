@@ -4,8 +4,8 @@ A set of [Claude Code](https://claude.com/claude-code) skills for Roblox game de
 and run a Roblox game to a professional standard, written down so an AI agent (or a new teammate) gets it right the
 first time.
 
-They cover the whole loop (design, Luau, saves, UI, 3D models, monetization, performance, QA, publishing, live ops,
-trailers) plus the things teams usually learn the hard way: upload moderation, Studio crash recovery, hash-guarded
+They cover the whole loop (design, Luau, saves, UI, 3D models, monetization, performance, QA, publishing, live ops)
+plus the things teams usually learn the hard way: upload moderation, Studio crash recovery, hash-guarded
 script pushes through the Studio MCP server, and coordinating several agents on one game. The rules come from a
 team shipping live Roblox games and from current Roblox documentation.
 
@@ -61,7 +61,6 @@ Studio; the rules still apply when you work by hand.
 | [roblox-playtest-qa](skills/roblox-playtest-qa/SKILL.md) | Kid-style QA, device matrix, first-time-user checks, purchase edge cases, bug reports, regression passes |
 | [roblox-policy-compliance](skills/roblox-policy-compliance/SKILL.md) | Text filtering, PolicyService, no off-platform links or rewards, honest like asks, odds, IP and privacy |
 | [roblox-upload-safety](skills/roblox-upload-safety/SKILL.md) | Mandatory check before any upload: codes, links, handles, logos, chat, brands; contact sheets; what to do if warned |
-| [roblox-trailers-video](skills/roblox-trailers-video/SKILL.md) | Trailers from real gameplay: Roblox's video rules, capture, eased cameras, 15-30 s structure, encoding |
 | [roblox-publishing-release](skills/roblox-publishing-release/SKILL.md) | Save vs publish, pre-publish audit, multi-place order, old servers, confirming in Activity History, rollback |
 | [roblox-studio-crash-recovery](skills/roblox-studio-crash-recovery/SKILL.md) | AutoSaves backup, Review, relinking with Save to Roblox As > Overwrite, auditing against source |
 | [roblox-studio-mcp-automation](skills/roblox-studio-mcp-automation/SKILL.md) | Driving Studio from agents: source on disk, hash-guarded writes and read-back, append-only log, no insert_asset for scripts |
